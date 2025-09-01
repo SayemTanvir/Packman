@@ -1,0 +1,10 @@
+Abraz 5180
+t 4890
+tur 4800
+tour 3780
+asmt 3740
+ifat 3640
+ifti 3490
+Shafi 3490
+dhur_miya 3290
+tt 2800
